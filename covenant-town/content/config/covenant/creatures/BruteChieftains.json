@@ -1,51 +1,42 @@
 {
-	"cvBruteChieftains":
-	{
-		"advMapAmount" :
-		{
-			 "max" : 16,
-			 "min" : 10
+	"cvBruteChieftains" : {
+		"advMapAmount" : {
+			"max" : 16,
+			"min" : 10
 		},
-		"name" :
-		{
+		"name" : {
 			"plural" : "鬼面兽首领",
 			"singular" : "鬼面兽首领"
 		},
-		"faction": "covenant",
+		"faction" : "covenant",
 		"aiValue" : 808,
 		"fightValue" : 791,
 		"attack" : 12,
 		"defense" : 8,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 400
 		},
-		"damage" :
-		{
-			 "min" : 6,
-			 "max" : 8
+		"damage" : {
+			"min" : 6,
+			"max" : 8
 		},
 		"speed" : 10,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "covenant/battle/Chief.def",
 			"map" : "covenant/map/Chief.def",
 			"iconSmall" : "covenant/iconsSmall/Chief.bmp",
 			"iconLarge" : "covenant/iconsBig/Chief.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
-				"walk" : 1.30,
+			"animationTime" : {
+				"walk" : 1.3,
 				"attack" : 1,
 				"idle" : 10,
 				"flight" : 1
 			},
-            "missile" :
-			{
+			"missile" : {
 				"projectile" : "covenant/battle/projectile/shot204.def",
 				"attackClimaxFrame" : 1,
-				"offset" :
-				{
+				"offset" : {
 					"upperX" : 40,
 					"upperY" : -50,
 					"middleX" : 50,
@@ -53,7 +44,20 @@
 					"lowerX" : 20,
 					"lowerY" : -10
 				},
-				"frameAngles" : [90, 70, 40, 20, 0, -20, -40, -50, -50, 0, 0, 0]
+				"frameAngles" : [
+					90,
+					70,
+					40,
+					20,
+					0,
+					-20,
+					-40,
+					-50,
+					-50,
+					0,
+					0,
+					0
+				]
 			}
 		},
 		"hitPoints" : 35,
@@ -61,105 +65,189 @@
 		"growth" : 5,
 		"level" : 4,
 		"shots" : 8,
-		"sound" :
-		{
+		"sound" : {
 			"attack" : "covenant/S204ATTK.wav",
 			"defend" : "covenant/S204DFND.wav",
 			"killed" : "covenant/S204KILL.wav",
 			"move" : "covenant/S204MOVE.wav",
-			"shoot": "covenant/S204dfnd.wav",
+			"shoot" : "covenant/S204dfnd.wav",
 			"wince" : "covenant/S204WNCE.wav"
 		},
-		"abilities" :
-		{
-                     "canshoot" :
-			{
+		"abilities" : {
+			"canshoot" : {
 				"type" : "SHOOTER"
 			},
-			"noMeleePenalty" :
-			{
+			"noMeleePenalty" : {
 				"type" : "NO_MELEE_PENALTY"
-		      },
-			 "shootsAllAdjacent" : 
-			{
+			},
+			"shootsAllAdjacent" : {
 				"type" : "SHOOTS_ALL_ADJACENT"
 			}
 		},
-		"stackExperience" :
-
-		[
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "primarySkill.attack",
 					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
+					//					"valueType" : "BASE_NUMBER"
 				},
-				"values" : [ 1, 2, 2, 3, 4, 5, 6, 6, 7, 8 ]
-			},	
-			{
-				"bonus" :
-				{
-					"subtype" : "primarySkill.defense",
-					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
-				},
-				"values" : [ 1, 2, 2, 3, 4, 4, 5, 6, 7, 8 ]
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
+					"subtype" : "primarySkill.defense",
+					"type" : "PRIMARY_SKILL"
+					//					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus" : {
 					"subtype" : "creatureDamageMax",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 1, 1, 2, 2, 3, 3, 4, 4, 5 ]
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "creatureDamageMin",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 1, 1, 2, 2, 3, 3, 4, 4, 4 ]
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"valueType" : "PERCENT_TO_BASE",
 					"type" : "STACK_HEALTH"
 				},
-				"values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 ]
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "STACKS_SPEED"
 				},
-				"values" : [ 0, 0, 1, 2, 2, 2, 3, 3, 3, 4]
+				"values" : [
+					0,
+					0,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "NEGATIVE_EFFECTS_IMMUNITY",
-				"subtype":"earth"
+					"subtype" : "earth"
 				},
-				"values" : [ false, false, false, false, true, true, true, true, true, true ]
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "FEARFUL",
 					"valueType" : "AT_MOST",
-					"val" : 0},
-				"values" : [ false, false, false, false, true, true, true, true, true, true ]
+					"val" : 0
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
 			},
 			{
-				"bonus" :
-				{
-					"type" : "SPELL_IMMUNITY", 
-					"subtype" : "spell.blind" //"spell.blind", 
+				"bonus" : {
+					"type" : "SPELL_IMMUNITY",
+					"subtype" : "spell.blind" //"spell.blind",
 				},
-				"values" : [ 0, 0, 0, 0, 0, 0, 0, 1, 1, 1 ]			
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1
+				]
 			}
 		]
 	}

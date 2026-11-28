@@ -1,28 +1,21 @@
 {
-	"covenant" :
-	{
-		"town" :
-		{
-			"buildings" :
-			{
-				"mageGuild1" :
-				{
+	"covenant" : {
+		"town" : {
+			"buildings" : {
+				"mageGuild1" : {
 					"description" : "进入魔法行会的来访英雄可以学会其中的魔法。",
 					"name" : "1级魔法行会",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"ore" : 5,
 						"gold" : 2000
 					},
 					"id" : 0
 				},
-				"mageGuild2" :
-				{
+				"mageGuild2" : {
 					"description" : "进入魔法行会的来访英雄可以学会其中的魔法。",
 					"name" : "2级魔法行会",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 4,
 						"ore" : 5,
@@ -34,12 +27,10 @@
 					"id" : 1,
 					"upgrades" : "mageGuild1"
 				},
-				"mageGuild3" :
-				{
+				"mageGuild3" : {
 					"description" : "进入魔法行会的来访英雄可以学会其中的魔法。",
 					"name" : "3级魔法行会",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 6,
 						"ore" : 5,
@@ -51,12 +42,10 @@
 					"id" : 2,
 					"upgrades" : "mageGuild2"
 				},
-				"mageGuild4" : 
-				{
+				"mageGuild4" : {
 					"description" : "进入魔法行会的来访英雄可以学会其中的魔法。",
 					"name" : "4级魔法行会",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 8,
 						"ore" : 5,
@@ -68,12 +57,10 @@
 					"id" : 3,
 					"upgrades" : "mageGuild3"
 				},
-				"mageGuild5" :
-				{
+				"mageGuild5" : {
 					"description" : "进入魔法行会的来访英雄可以学会其中的魔法。",
 					"name" : "5级魔法行会",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 10,
 						"ore" : 5,
@@ -85,58 +72,48 @@
 					"id" : 4,
 					"upgrades" : "mageGuild4"
 				},
-				"tavern" :
-				{
+				"tavern" : {
 					"name" : "酒馆",
 					"description" : "酒馆可提高驻军的士气。",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 500
 					},
 					"id" : 5
 				},
-				"shipyard" :
-				{
+				"shipyard" : {
 					"name" : "船坞",
 					"description" : "船坞允许你购买船只。",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 20,
 						"gold" : 2000
 					},
 					"id" : 6
 				},
-				"fort" :
-				{
+				"fort" : {
 					"name" : "堡垒",
 					"description" : "堡垒可为你的城镇提供城墙。",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 20,
 						"ore" : 20,
 						"gold" : 5000
 					},
 					"id" : 7
 				},
-				"citadel" :
-				{
+				"citadel" : {
 					"name" : "大本营",
 					"description" : "大本营不仅使生物的基本生长率提高50%，还能加强城镇的防御设施。",
-					"cost" :
-					{
+					"cost" : {
 						"ore" : 5,
 						"gold" : 2500
 					},
 					"id" : 8,
 					"upgrades" : "fort"
 				},
-				"castle" :
-				{
+				"castle" : {
 					"name" : "城堡",
 					"description" : "城堡可提供2座副箭塔以加强城镇的防御，而且还使生物的基本生长率加倍。",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 10,
 						"ore" : 10,
 						"gold" : 5000
@@ -144,87 +121,92 @@
 					"id" : 9,
 					"upgrades" : "citadel"
 				},
-				"villageHall" :
-				{
+				"villageHall" : {
 					"name" : "议事堂",
 					"description" : "议事堂可以让你购买城镇建筑，并每天向你提供500个金币。",
 					"id" : 10,
 					"mode" : "auto"
 				},
-				"townHall" :
-				{
+				"townHall" : {
 					"name" : "内政厅",
 					"description" : "内政厅可以让你购买城镇建筑，并每天向你提供1000个金币。",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 2500
 					},
 					"id" : 11,
-					"requires" : [ "tavern" ],
+					"requires" : [
+						"tavern"
+					],
 					"upgrades" : "villageHall"
 				},
-				"cityHall" :
-				{
+				"cityHall" : {
 					"name" : "议会",
 					"description" : "议会可以让你购买城镇建筑并每天向你提供2000个金币。",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 5000
 					},
-					"requires" : [ "allOf", [ "mageGuild1" ], [ "blacksmith" ], [ "marketplace" ] ],
+					"requires" : [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"blacksmith"
+						],
+						[
+							"marketplace"
+						]
+					],
 					"id" : 12,
 					"upgrades" : "townHall"
 				},
-				"capitol" :
-				{
+				"capitol" : {
 					"name" : "国会",
 					"description" : "国会每天向你提供4000个金币。",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 10000
 					},
 					"id" : 13,
-					"requires" : [ "castle" ],
+					"requires" : [
+						"castle"
+					],
 					"upgrades" : "cityHall"
 				},
-				"marketplace" :
-				{
+				"marketplace" : {
 					"name" : "市场",
 					"description" : "市场可让你交换资源(你所拥有的市场越多，价格越便宜)。",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 500
 					},
 					"id" : 14
 				},
-				"resourceSilo" :
-				{
+				"resourceSilo" : {
 					"description" : "物资仓库每天为你额外提供1水银。",
 					"name" : "物资仓库",
-					"cost" :
-					{
+					"cost" : {
 						"ore" : 5,
 						"gold" : 5000
 					},
-					"requires" : [ "marketplace" ],
-					"produce": { "mercury": 1 },
+					"requires" : [
+						"marketplace"
+					],
+					"produce" : {
+						"mercury" : 1
+					},
 					"id" : 15
 				},
-				"blacksmith" :
-				{
+				"blacksmith" : {
 					"description" : "铁匠铺可向你的军队提供弩车。",
 					"name" : "铁匠铺",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 1000
 					},
 					"warMachine" : "ballista",
 					"id" : 16
 				},
-				"horde1" :
-				{
+				"horde1" : {
 					"description" : "魔幻之境使豺狼步兵和豺狼队长的周产量+6。",
 					"name" : "魔幻之境",
 					"cost" : {
@@ -233,8 +215,7 @@
 					"id" : 18,
 					"upgrades" : "dwellingLvl2"
 				},
-				"horde1Upgr" :
-				{
+				"horde1Upgr" : {
 					"description" : "魔幻之境使豺狼步兵和豺狼队长的周产量+6。",
 					"name" : "魔幻之境",
 					"cost" : {
@@ -242,29 +223,33 @@
 					},
 					"id" : 19,
 					"upgrades" : "dwellingUpLvl2",
-					"requires" : [ "horde1" ],
+					"requires" : [
+						"horde1"
+					],
 					"mode" : "auto"
 				},
-				"ship" :
-				{
+				"ship" : {
 					"name" : "船只",
 					"description" : "船员们正在等待起航。",
 
 					"id" : 20
 				},
-				"special1" :
-				{
+				"special1" : {
 					"description" : "只需支付少量费用，你就可以从空间舱购买宝物。并且允许出售宝物。",
 					"name" : "空间舱",
 					"cost" : {
 						"gold" : 10000
 					},
-					"requires" : [ "marketplace" ],
-					"marketModes" : ["resource-artifact", "artifact-resource"],
+					"requires" : [
+						"marketplace"
+					],
+					"marketModes" : [
+						"resource-artifact",
+						"artifact-resource"
+					],
 					"id" : 17
 				},
-				"special2" :
-				{
+				"special2" : {
 					"description" : "在先知祈福柱里，你可以花钱学习四种派系的魔法。",
 					"name" : "先知祈福柱",
 					"cost" : {
@@ -272,21 +257,31 @@
 						"wood" : 10,
 						"gold" : 5000
 					},
-					"requires" : [ "mageGuild1" ],
-					"marketModes" : ["resource-skill"],
+					"requires" : [
+						"mageGuild1"
+					],
+					"marketModes" : [
+						"resource-skill"
+					],
 					"id" : 21
 				},
-				"grail" :
-				{
+				"grail" : {
 					"description" : "光晕使每周的生物产量提高50%，每天为你的王国额外提供5000个金币，并使所有的已方英雄幸运值+2。",
 					"name" : "光晕",
 					"id" : 26,
-					"produce": { "gold": 5000 },
-					"bonuses" : [ { "type" : "LUCK", "val" : 2, "propagator" : "PLAYER" } ],
+					"produce" : {
+						"gold" : 5000
+					},
+					"bonuses" : [
+						{
+							"type" : "LUCK",
+							"val" : 2,
+							"propagator" : "PLAYER"
+						}
+					],
 					"mode" : "grail"
 				},
-				"dwellingLvl1" :
-				{
+				"dwellingLvl1" : {
 					"description" : "精神兵营允许你招募野猪兽。",
 					"name" : "精神兵营",
 					"cost" : {
@@ -294,56 +289,85 @@
 						"ore" : 5,
 						"wood" : 5
 					},
-					"requires" : [ "fort" ],
+					"requires" : [
+						"fort"
+					],
 					"id" : 30
 				},
-				"dwellingLvl2" :
-				{
+				"dwellingLvl2" : {
 					"description" : "幻象之间允许你招募豺狼步兵。",
 					"name" : "幻象之间",
 					"cost" : {
 						"gold" : 1500,
 						"ore" : 5
 					},
-					"requires" : [ "allOf", [ "mageGuild1" ], [ "dwellingLvl1" ] ],
+					"requires" : [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"dwellingLvl1"
+						]
+					],
 					"id" : 31
 				},
-				"dwellingLvl3" :
-				{
+				"dwellingLvl3" : {
 					"description" : "虫群核心允许你招募异虫。",
 					"name" : "虫群核心",
 					"cost" : {
 						"gold" : 1500,
 						"ore" : 5
 					},
-					"requires" : [ "allOf", [ "mageGuild1" ], [ "dwellingLvl1" ] ],
+					"requires" : [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"dwellingLvl1"
+						]
+					],
 					"id" : 32
 				},
-				"dwellingLvl4" :
-				{
+				"dwellingLvl4" : {
 					"description" : "鬼面吊舱允许你招募鬼面兽。",
 					"name" : "鬼面吊舱",
 					"cost" : {
 						"gold" : 2000,
 						"ore" : 5,
 						"wood" : 5
-						},
-					"requires" : [ "allOf", [ "dwellingLvl1" ], [ "dwellingLvl2" ] ],
+					},
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl1"
+						],
+						[
+							"dwellingLvl2"
+						]
+					],
 					"id" : 33
 				},
-				"dwellingLvl5" :
-				{
+				"dwellingLvl5" : {
 					"description" : "精英飞船允许你招募精英战士。",
 					"name" : "精英飞船",
 					"cost" : {
 						"gold" : 2000,
 						"ore" : 10
 					},
-					"requires" : [ "allOf", [ "dwellingLvl1" ], [ "dwellingLvl3" ] ],
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl1"
+						],
+						[
+							"dwellingLvl3"
+						]
+					],
 					"id" : 34
 				},
-				"dwellingLvl6" :
-				{
+				"dwellingLvl6" : {
 					"description" : "传送接口允许你招募猎人。",
 					"name" : "传送接口",
 					"cost" : {
@@ -355,11 +379,18 @@
 						"crystal" : 2,
 						"gems" : 2
 					},
-					"requires" : [ "allOf", [ "dwellingLvl4" ], [ "dwellingLvl5" ] ],
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl4"
+						],
+						[
+							"dwellingLvl5"
+						]
+					],
 					"id" : 35
 				},
-				"dwellingLvl7" :
-				{
+				"dwellingLvl7" : {
 					"description" : "尖峰议会允许你招募空间鬼魂。",
 					"name" : "尖峰议会",
 					"cost" : {
@@ -368,11 +399,12 @@
 						"mercury" : 10,
 						"ore" : 10
 					},
-					"requires" : [ "dwellingLvl6" ],
+					"requires" : [
+						"dwellingLvl6"
+					],
 					"id" : 36
 				},
-				"dwellingUpLvl1" :
-				{
+				"dwellingUpLvl1" : {
 					"description" : "高级精神兵营允许你招募重装野猪兽。",
 					"name" : "高级精神兵营",
 					"cost" : {
@@ -381,8 +413,7 @@
 					"id" : 37,
 					"upgrades" : "dwellingLvl1"
 				},
-				"dwellingUpLvl2" :
-				{
+				"dwellingUpLvl2" : {
 					"description" : "高级幻象之间允许你招募豺狼队长。",
 					"name" : "高级幻象之间",
 					"cost" : {
@@ -394,8 +425,7 @@
 					"id" : 38,
 					"upgrades" : "dwellingLvl2"
 				},
-				"dwellingUpLvl3" :
-				{
+				"dwellingUpLvl3" : {
 					"description" : "高级虫群核心允许你招募雄蜂。",
 					"name" : "高级虫群核心",
 					"cost" : {
@@ -406,8 +436,7 @@
 					"id" : 39,
 					"upgrades" : "dwellingLvl3"
 				},
-				"dwellingUpLvl4" :
-				{
+				"dwellingUpLvl4" : {
 					"description" : "高级鬼面吊舱允许你招募鬼面兽首领。",
 					"name" : "高级鬼面吊舱",
 					"cost" : {
@@ -415,12 +444,13 @@
 						"ore" : 5,
 						"mercury" : 5
 					},
-					"requires" : [ "dwellingUpLvl2" ],
+					"requires" : [
+						"dwellingUpLvl2"
+					],
 					"id" : 40,
 					"upgrades" : "dwellingLvl4"
 				},
-				"dwellingUpLvl5" :
-				{
+				"dwellingUpLvl5" : {
 					"description" : "高级精英飞船允许你招募精英剑士。",
 					"name" : "高级精英飞船",
 					"cost" : {
@@ -431,8 +461,7 @@
 					//"requires" : [ "mageGuild1" ],
 					"upgrades" : "dwellingLvl5"
 				},
-				"dwellingUpLvl6" :
-				{
+				"dwellingUpLvl6" : {
 					"description" : "高级传送接口允许你招募胡格洛猎人。",
 					"name" : "高级传送接口",
 					"cost" : {
@@ -442,12 +471,13 @@
 						"crystal" : 3,
 						"gems" : 3
 					},
-					"requires" : [ "mageGuild2" ],
+					"requires" : [
+						"mageGuild2"
+					],
 					"id" : 42,
 					"upgrades" : "dwellingLvl6"
 				},
-				"dwellingUpLvl7" :
-				{
+				"dwellingUpLvl7" : {
 					"description" : "高级尖峰议会允许你招募空间幽灵。",
 					"name" : "高级尖峰议会",
 					"cost" : {
@@ -463,4 +493,3 @@
 		}
 	}
 }
-
