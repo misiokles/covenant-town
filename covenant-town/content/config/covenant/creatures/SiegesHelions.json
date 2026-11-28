@@ -1,42 +1,50 @@
 {
-	"cvSiegesHelions" : {
-		"advMapAmount" : {
-			"max" : 5,
-			"min" : 2
+	"cvSiegesHelions":
+	{
+		"advMapAmount" :
+		{
+			 "max" : 5,
+			 "min" : 2
 		},
-		"name" : {
+		"name" :
+		{
 			"plural" : "空间战魂",
 			"singular" : "空间战魂"
 		},
-		"faction" : "covenant",
+		"faction": "covenant",
 		"aiValue" : 33981,
 		"fightValue" : 24709,
 		"attack" : 28,
 		"defense" : 28,
-		"cost" : {
-			"gold" : 8000,
-			"mercury" : 3
+		"cost" :
+		{
+			"gold" : 8000, "mercury" : 3
 		},
-		"damage" : {
-			"min" : 45,
-			"max" : 65
+		"damage" :
+		{
+			 "min" : 45,
+			 "max" : 65
 		},
 		"speed" : 12,
-		"graphics" : {
+		"graphics" :
+		{
 			"animation" : "covenant/battle/cr211.def",
 			"map" : "covenant/map/cr211.def",
 			"iconSmall" : "covenant/iconsSmall/cr211.bmp",
 			"iconLarge" : "covenant/iconsBig/cr211.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" : {
-				"walk" : 1.3,
+			"animationTime" :
+			{
+				"walk" : 1.30,
 				"attack" : 1,
 				"idle" : 10
 			},
-			"missile" : {
+            "missile" :
+			{
 				"projectile" : "covenant/battle/projectile/shot211.def",
 				"attackClimaxFrame" : 1,
-				"offset" : {
+				"offset" :
+				{
 					"upperX" : 40,
 					"upperY" : -50,
 					"middleX" : 50,
@@ -44,245 +52,152 @@
 					"lowerX" : 20,
 					"lowerY" : -10
 				},
-				"frameAngles" : [
-					90,
-					70,
-					40,
-					20,
-					0,
-					-20,
-					-40,
-					-50,
-					-50,
-					0,
-					0,
-					0
-				]
+				"frameAngles" : [90, 70, 40, 20, 0, -20, -40, -50, -50, 0, 0, 0]
 			}
 		},
 		"hitPoints" : 500,
 		"doubleWide" : true,
 		"growth" : 1,
 		"level" : 8,
-		"shots" : 2,
-		"sound" : {
+		"shots" : 2,	
+		"sound" :
+		{
 			"attack" : "covenant/S211ATTK.wav",
-			"defend" : "covenant/S211DFND.wav",
-			"killed" : "covenant/S211KILL.wav",
-			"move" : "covenant/S211MOVE.wav",
-			"shoot" : "covenant/S211shot.wav",
-			"wince" : "covenant/S211WNCE.wav"
+			"defend": "covenant/S211DFND.wav",
+			"killed": "covenant/S211KILL.wav",
+			"move": "covenant/S211MOVE.wav",
+			"shoot": "covenant/S211shot.wav",
+			"wince": "covenant/S211WNCE.wav"
 		},
-		"abilities" : {
-			"canFly" : {
+		"abilities" :
+		{
+			"canFly" : 
+			{
 				"type" : "FLYING"
 			},
-			"canshoot" : {
+			 "canshoot" :
+			{
 				"type" : "SHOOTER"
 			},
-			"noMeleePenalty" : {
+			"noMeleePenalty" :
+			{
 				"type" : "NO_MELEE_PENALTY"
 			},
-			"nonliving" : {
+			"nonliving":
+			{	
 				"type" : "NON_LIVING"
 			},
-			"KING3" : {
+			"KING3":
+			{
 				"type" : "KING",
 				"val" : 3
+				
 			},
-			"attacksAllAdjacent" : {
-				"type" : "ATTACKS_ALL_ADJACENT"
-			},
-			"shootsAllAdjacent" : {
+			"attacksAllAdjacent":
+			{
+				"type":"ATTACKS_ALL_ADJACENT"
+            },
+			 "shootsAllAdjacent" : 
+			{
 				"type" : "SHOOTS_ALL_ADJACENT"
 			},
-			"fearless" : {
-				"type" : "FEARLESS"
-			},
-			"doubleDamage" : {
+			"fearless" :
+			{
+				"type" : "FEARFUL",
+				"valueType" : "AT_MOST",
+				"val" : 0},
+			"doubleDamage" :
+			{
 				"type" : "DOUBLE_DAMAGE_CHANCE",
 				"val" : 20
-			}
+			}	
 		},
-		"stackExperience" : [
+		"stackExperience" :
+ 
+		[
 			{
-				"bonus" : {
+				"bonus" :
+				{
 					"subtype" : "primarySkill.attack",
 					"type" : "PRIMARY_SKILL"
-					//					"valueType" : "BASE_NUMBER"
+//					"valueType" : "BASE_NUMBER"
 				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
+				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+			},	
 			{
-				"bonus" : {
+				"bonus" :
+				{
 					"subtype" : "primarySkill.defence",
 					"type" : "PRIMARY_SKILL"
-					//					"valueType" : "BASE_NUMBER"
+//					"valueType" : "BASE_NUMBER"
 				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
+				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
 			},
 			{
-				"bonus" : {
+				"bonus" :
+				{
 					"subtype" : "creatureDamageMax",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
+				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
 			},
 			{
-				"bonus" : {
+				"bonus" :
+				{
 					"subtype" : "creatureDamageMin",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
+				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
 			},
 			{
-				"bonus" : {
+				"bonus" :
+				{
 					"valueType" : "PERCENT_TO_BASE",
 					"type" : "STACK_HEALTH"
 				},
-				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					35,
-					40,
-					45,
-					50
-				]
+				"values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 ]
 			},
 			{
-				"bonus" : {
+				"bonus" :
+				{
 					"type" : "STACKS_SPEED"
 				},
-				"values" : [
-					0,
-					0,
-					0,
-					1,
-					1,
-					1,
-					1,
-					1,
-					1,
-					1
-				]
+				"values" : [ 0, 0, 0, 1, 1, 1, 1, 1, 1, 1]
 			},
 			{
-				"bonus" : {
+				"bonus" :
+				{
 					"type" : "ADDITIONAL_RETALIATION" //shield effect
 				},
-				"values" : [
-					0,
-					0,
-					0,
-					0,
-					1,
-					1,
-					1,
-					1,
-					1,
-					2
-				]
+				"values" : [ 0, 0, 0, 0, 1, 1, 1, 1, 1, 2]
 			},
 			{
-				"bonus" : {
-					"type" : "FEAR"
+				"bonus" :
+				{
+					"type" : "FEARFUL",
+					"val" : 10,
+					"propagator" : "BATTLE_WIDE",
+					"propagationUpdater" : "BONUS_OWNER_UPDATER",
+					"limiters" : ["OPPOSITE_SIDE", {"type": "HAS_ANOTHER_BONUS_LIMITER", "bonusType": "LIVING"}]},
+				"values" : [ false, false, false, false, false, false, false, true, true, true ]
+			},
+			{
+				"bonus" :
+				{
+						"subtype" : "any",
+						"type" : "SPELL_DAMAGE_REDUCTION"
 				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true
-				]
+				"values" : [ 0, 0, 0, 0, 100, 100, 100, 100, 100, 100 ]
 			},
 			{
-				"bonus" : {
-					"subtype" : "any",
-					"type" : "SPELL_DAMAGE_REDUCTION"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					0,
-					100,
-					100,
-					100,
-					100,
-					100,
-					100
-				]
-			},
-			{
-				"bonus" : {
+				"bonus" :
+				{
 					"type" : "NO_DISTANCE_PENALTY"
 				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true,
-					true
-				]
+				"values" : [ false, false, false, false, false, false, true, true, true, true ]
 			}
 		]
 	}
 }
+
+
