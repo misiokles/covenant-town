@@ -1,124 +1,241 @@
 {
 	"cvHelion" : {
 		"abilities" : {
-			"canFly" : 
-			{
+			"canFly" : {
 				"type" : "FLYING"
 			},
-			 "strikeAndReturn" : 
-			{
+			"strikeAndReturn" : {
 				"type" : "RETURN_AFTER_STRIKE"
-			},		
-			"KING3":
-			{
-				"type" : "KING",
-				"val" : 3		
 			},
-			"nonliving":
-			{	
+			"KING3" : {
+				"type" : "KING",
+				"val" : 3
+			},
+			"nonliving" : {
 				"type" : "NON_LIVING"
 			}
 		},
-		"stackExperience" :
- 
-		[
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "primarySkill.attack",
 					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
+					//					"valueType" : "BASE_NUMBER"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
-			},	
-			{
-				"bonus" :
-				{
-					"subtype" : "primarySkill.defence",
-					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
-				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
+					"subtype" : "primarySkill.defence",
+					"type" : "PRIMARY_SKILL"
+					//					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus" : {
 					"subtype" : "creatureDamageMax",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "creatureDamageMin",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"valueType" : "PERCENT_TO_BASE",
 					"type" : "STACK_HEALTH"
 				},
-				"values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 ]
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "STACKS_SPEED"
 				},
-				"values" : [ 0, 0, 0, 1, 2, 3, 3, 4, 4, 4]
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "ADDITIONAL_RETALIATION"
 				},
-				"values" : [ 0, 0, 0, 0, 1, 1, 2, 2, 3, 4]
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					4
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "LEVEL_SPELL_IMMUNITY"
 				},
-				"values" : [ 0, 0, 1, 1, 1, 1, 1, 1, 1, 1]
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "RECEPTIVE"
 				},
-				"values" : [ false, false, true, true, true, true, true, true, true, true ]
+				"values" : [
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "GENERAL_DAMAGE_REDUCTION",
-					"subtype" : "damageTypeMelee", //shield effect
+					"subtype" : "damageTypeMelee" //shield effect
 				},
-				"values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "DEFENSIVE_STANCE"
 				},
-				"values" : [ 4, 8, 12, 16, 20, 24, 28, 32, 36, 40]
+				"values" : [
+					4,
+					8,
+					12,
+					16,
+					20,
+					24,
+					28,
+					32,
+					36,
+					40
+				]
 			}
 		],
-		"advMapAmount" : {"max" : 10, "min" : 4},
+		"advMapAmount" : {
+			"max" : 10,
+			"min" : 4
+		},
 		"aiValue" : 6147,
 		"attack" : 18,
-		"cost" : { "gold" : 2000, "mercury" : 1 },
-		"damage" : {"max" : 40, "min" : 30},
+		"cost" : {
+			"gold" : 2000,
+			"mercury" : 1
+		},
+		"damage" : {
+			"max" : 40,
+			"min" : 30
+		},
 		"defense" : 18,
 		"faction" : "covenant",
 		"fightValue" : 4950,
 		"graphics" : {
 			"animation" : "covenant/battle/CR209.DEF",
-			"animationTime" : { "attack" : 1,  "idle" : 4, "walk" : 1.30 },
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 4,
+				"walk" : 1.3
+			},
 			"map" : "covenant/map/7aa.def",
 			"iconSmall" : "covenant/iconsSmall/CPrS209F.bmp",
 			"iconLarge" : "covenant/iconsBig/CPrL209B.bmp",
@@ -126,17 +243,22 @@
 		},
 		"growth" : 2,
 		"hitPoints" : 165,
-        "doubleWide" : true,
+		"doubleWide" : true,
 		"level" : 7,
-		"name" : { "plural" : "空间鬼魂", "singular" : "空间鬼魂" },
+		"name" : {
+			"plural" : "空间鬼魂",
+			"singular" : "空间鬼魂"
+		},
 		"sound" : {
 			"attack" : "covenant/S209ATTK.wav",
-			"defend": "covenant/S209DFND.wav",
-			"killed": "covenant/S209KILL.wav",
-			"move": "covenant/S209MOVE.wav",
-			"wince": "covenant/S209WNCE.wav"
+			"defend" : "covenant/S209DFND.wav",
+			"killed" : "covenant/S209KILL.wav",
+			"move" : "covenant/S209MOVE.wav",
+			"wince" : "covenant/S209WNCE.wav"
 		},
 		"speed" : 16,
-		"upgrades" : [ "cvHeavyHelion" ]
+		"upgrades" : [
+			"cvHeavyHelion"
+		]
 	}
 }

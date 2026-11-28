@@ -1,45 +1,41 @@
 {
-	"cvJackal":
-	{
-		"name" :
-		{
+	"cvJackal" : {
+		"name" : {
 			"plural" : "豺狼步兵",
 			"singular" : "豺狼步兵"
 		},
-		"advMapAmount" :
-		{
-			 "max" : 30,
-			 "min" : 16
+		"advMapAmount" : {
+			"max" : 30,
+			"min" : 16
 		},
 		"faction" : "covenant",
 		"aiValue" : 179,
 		"attack" : 6,
 		"hasDoubleWeek" : true,
-                "cost" :
-		{
+		"cost" : {
 			"gold" : 120
 		},
-		"damage" :
-		{
-			 "max" : 4,
-			 "min" : 2
+		"damage" : {
+			"max" : 4,
+			"min" : 2
 		},
 		"defense" : 7,
 		"fightValue" : 189,
 		"horde" : 6,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "covenant/battle/CR197.def",
-			"animationTime" : { "attack" : 1,  "idle" : 10, "walk" : 1 },
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
 			"map" : "covenant/map/gruntsoldier.def",
 			"iconSmall" : "covenant/iconsSmall/CPrS197F.bmp",
 			"iconLarge" : "covenant/iconsBig/CPrL197B.bmp",
 			"timeBetweenFidgets" : 1,
-			"missile" :
-			{
+			"missile" : {
 				"projectile" : "covenant/battle/projectile/SHOT198.DEF",
-				"offset" :
-				{
+				"offset" : {
 					"upperX" : 41,
 					"upperY" : -92,
 					"middleX" : 58,
@@ -48,111 +44,197 @@
 					"lowerY" : -14
 				},
 				"attackClimaxFrame" : 8,
-				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
 			}
 		},
 
 		"growth" : 8,
 		"hitPoints" : 20,
-              	"level" : 2,
-//		"shots" : 8,
-		"upgrades":
-		[
+		"level" : 2,
+		//		"shots" : 8,
+		"upgrades" : [
 			"cvJackalMajor"
 		],
-		"sound" :
-		{
+		"sound" : {
 			"attack" : "covenant/S199ATTK.wav",
-			"defend": "covenant/S199DFND.wav",
-			"killed": "covenant/S199KILL.wav",
-			"move": "covenant/S199MOVE.wav",
-			"wince": "covenant/S199WNCE.wav"
+			"defend" : "covenant/S199DFND.wav",
+			"killed" : "covenant/S199KILL.wav",
+			"move" : "covenant/S199MOVE.wav",
+			"wince" : "covenant/S199WNCE.wav"
 		},
 		"speed" : 4,
-		"abilities" :
-		{
-		"generalDamageReduction" :
-			{
+		"abilities" : {
+			"generalDamageReduction" : {
 				"type" : "GENERAL_DAMAGE_REDUCTION",
 				"subtype" : "damageTypeMelee",
 				"val" : 10
-                         },
-			"airShield":
-			{
-				"type":"GENERAL_DAMAGE_REDUCTION",
-				"subtype": "damageTypeRanged",
+			},
+			"airShield" : {
+				"type" : "GENERAL_DAMAGE_REDUCTION",
+				"subtype" : "damageTypeRanged",
 				"val" : 10
-			}	
+			}
 		},
-		"stackExperience" :
- 
-		[
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "primarySkill.attack",
 					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
+					//					"valueType" : "BASE_NUMBER"
 				},
-				"values" : [ 0, 1, 1, 2, 2, 2, 3, 3, 3, 4 ]
-			},	
-			{
-				"bonus" :
-				{
-					"subtype" : "primarySkill.defence",
-					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
-				},
-				"values" : [ 1, 1, 1, 2, 2, 3, 3, 3, 4, 4 ]
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
+					"subtype" : "primarySkill.defence",
+					"type" : "PRIMARY_SKILL"
+					//					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					4
+				]
+			},
+			{
+				"bonus" : {
 					"subtype" : "creatureDamageMax",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 1, 1, 1, 2, 2, 2, 3, 3, 4 ]
+				"values" : [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "creatureDamageMin",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 0, 1, 1, 1, 2, 2, 3, 3, 3 ]
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"valueType" : "PERCENT_TO_BASE",
 					"type" : "STACK_HEALTH"
 				},
-				"values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 ]
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "GENERAL_DAMAGE_REDUCTION",
-					"subtype" : "damageTypeMelee", //shield effect
+					"subtype" : "damageTypeMelee" //shield effect
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 12]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					12
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "GENERAL_DAMAGE_REDUCTION",
-					"subtype" : "damageTypeRanged", //shield effect
+					"subtype" : "damageTypeRanged" //shield effect
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 12]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					12
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "ENCHANTED",
 					"subtype" : "spell.mirth",
 					"addInfo" : 3
 				},
-				"values" : [ 0, 0, 0, 0, 1, 1, 1, 1, 2, 2 ]
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2
+				]
 			}
 		]
 	}

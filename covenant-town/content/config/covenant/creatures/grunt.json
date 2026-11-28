@@ -1,43 +1,39 @@
 {
-	"cvGrunt":
-	{
-		"name" :
-		{
+	"cvGrunt" : {
+		"name" : {
 			"plural" : "野猪兽",
 			"singular" : "野猪兽"
 		},
-		"advMapAmount" :
-		{
-			 "max" : 50,
-			 "min" : 20
+		"advMapAmount" : {
+			"max" : 50,
+			"min" : 20
 		},
 		"faction" : "covenant",
 		"aiValue" : 134,
 		"attack" : 2,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 25
 		},
-		"damage" :
-		{
-			 "max" : 2,
-			 "min" : 1
+		"damage" : {
+			"max" : 2,
+			"min" : 1
 		},
 		"defense" : 2,
 		"fightValue" : 143,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "covenant/battle/grunt.def",
-			"animationTime" : { "attack" : 1,  "idle" : 10, "walk" : 1.3 },
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1.3
+			},
 			"map" : "covenant/map/gruntmap.def",
 			"iconSmall" : "covenant/iconsSmall/grunts.bmp",
 			"iconLarge" : "covenant/iconsBig/gruntl.bmp",
 			"timeBetweenFidgets" : 1,
-			"missile" :
-			{
+			"missile" : {
 				"projectile" : "covenant/battle/projectile/plasmashot.def",
-				"offset" :
-				{
+				"offset" : {
 					"upperX" : 41,
 					"upperY" : -92,
 					"middleX" : 58,
@@ -45,82 +41,150 @@
 					"lowerX" : 29,
 					"lowerY" : -14
 				},
-				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0],
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				],
 				"attackClimaxFrame" : 8
-			},			
+			}
 		},
 
 		"growth" : 20,
 		"hitPoints" : 4,
 		"horde" : 7,
 		"level" : 1,
-//		"shots" : 8,		
-		"upgrades":
-		[
+		//		"shots" : 8,
+		"upgrades" : [
 			"cvGrunt2"
 		],
-		"sound" :
-		{
+		"sound" : {
 			"attack" : "covenant/S197ATTK.wav",
-			"defend": "covenant/S197DFND.wav",
-			"killed": "covenant/S197KILL.wav",
-			"move": "covenant/S197MOVE.wav",
-			"wince": "covenant/S197WNCE.wav"
+			"defend" : "covenant/S197DFND.wav",
+			"killed" : "covenant/S197KILL.wav",
+			"move" : "covenant/S197MOVE.wav",
+			"wince" : "covenant/S197WNCE.wav"
 		},
 		"speed" : 7,
-		"abilities" :
-		{},
-		"stackExperience" :
- 
-		[
+		"abilities" : {},
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "primarySkill.attack",
 					"type" : "PRIMARY_SKILL",
 					"valueType" : "BASE_NUMBER"
 				},
-				"values" : [ 0, 1, 1, 1, 1, 2, 2, 2, 2, 3 ]
-			},	
+				"values" : [
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "primarySkill.defence",
 					"type" : "PRIMARY_SKILL",
 					"valueType" : "BASE_NUMBER"
 				},
-				"values" : [ 1, 1, 1, 1, 2, 2, 2, 2, 3, 3 ]
-			},	
+				"values" : [
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "creatureDamageMin", //min
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 0, 0, 1, 1, 1, 1, 2, 2, 2 ]
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "creatureDamageMax", //max
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 0, 1, 1, 1, 1, 2, 2, 2, 2 ]
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"valueType" : "PERCENT_TO_BASE",
 					"type" : "STACK_HEALTH"
 				},
-				"values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 ]
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "STACKS_SPEED"
 				},
-				"values" : [ 0, 0, 0, 1, 1, 1, 1, 1, 1, 2]
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
 			}
 		]
 	}

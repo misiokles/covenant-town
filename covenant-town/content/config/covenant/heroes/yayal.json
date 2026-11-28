@@ -1,34 +1,40 @@
 {
-	"yayal" : 
-	{
+	"yayal" : {
 		"class" : "slipspacer",
 		"female" : false,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "幺幺",
 			"biography" : "我杀了恶魔！没有？我去试试！好极了！我得到了咕噜人的帮助。我们去厮杀了！好极了！我倒挺聪明。我让朋友们去厮杀，我告诉精英我做到了。我还活着。好极了！朋友死了。好极了！我显然不够朋友。他们死了。我是个糟糕的朋友。好极了！",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "达到1级以后提高野猪兽或重装野猪兽的攻击力与防御力。",
 				"tooltip" : "生物强化：野猪兽",
 				"name" : "野猪兽"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "covenant/heroes/yayal/spec-small.bmp",
 			"specialtyLarge" : "covenant/heroes/yayal/spec-large.bmp",
 			"large" : "covenant/heroes/yayal/portrait-large.bmp",
 			"small" : "covenant/heroes/yayal/portrait-small.bmp"
 		},
-		"army" :
-		[
-			{ "creature" : "cvGrunt", "min" : 15, "max" : 25 },
-			{ "creature" : "cvGrunt", "min" : 15, "max" : 25 },
-			{ "creature" : "cvGrunt", "min" : 15, "max" : 25}
+		"army" : [
+			{
+				"creature" : "cvGrunt",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "cvGrunt",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "cvGrunt",
+				"min" : 15,
+				"max" : 25
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "tactics"
@@ -38,9 +44,8 @@
 				"skill" : "artillery"
 			}
 		],
-		
-		"specialty":
-		{
+
+		"specialty" : {
 			"creature" : "cvGrunt"
 		}
 	}

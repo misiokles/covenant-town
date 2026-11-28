@@ -1,29 +1,23 @@
 {
-	"arbiter" : 
-	{
+	"arbiter" : {
 		"class" : "slipspacer",
 		"female" : false,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "帕鲁托",
-			"biography" : "帕鲁托通过在星盟与人类许多场战役中的优异表现赢得了猎人的职阶。他的策略被认为是懦弱的，因为他会用燃料棒弹药武装他的友军，并指挥他们处处为自己的部队提供掩护。最终，他的战术实力得到了承认，帕鲁托现在骄傲地成为鬼面兽，精英和猎人的指挥官。", 
-			"specialty" :
-			{
+			"biography" : "帕鲁托通过在星盟与人类许多场战役中的优异表现赢得了猎人的职阶。他的策略被认为是懦弱的，因为他会用燃料棒弹药武装他的友军，并指挥他们处处为自己的部队提供掩护。最终，他的战术实力得到了承认，帕鲁托现在骄傲地成为鬼面兽，精英和猎人的指挥官。",
+			"specialty" : {
 				"description" : "达到5级以后提高精英战士或精英剑士的攻击力与防御力。",
 				"tooltip" : "生物强化：精英战士",
 				"name" : "精英战士"
 			}
 		},
-		"images" :
-		{
-			
+		"images" : {
 			"specialtySmall" : "covenant/heroes/arbiter/spec-small.bmp",
 			"specialtyLarge" : "covenant/heroes/arbiter/spec-large.bmp",
 			"large" : "covenant/heroes/arbiter/portrait-large.bmp",
 			"small" : "covenant/heroes/arbiter/portrait-small.bmp"
 		},
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "cvGrunt",
 				"max" : 25,
@@ -41,15 +35,14 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "advanced",
 				"skill" : "offence"
 			}
 		],
-		
-		"specialty":  {
+
+		"specialty" : {
 			"creature" : "cvElite"
 		}
 	}

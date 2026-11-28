@@ -1,41 +1,46 @@
 {
-	"bractamus" : 
-	{
+	"bractamus" : {
 		"class" : "councillor",
 		"female" : false,
-                 "texts" :
-		{
+		"texts" : {
 			"name" : "布拉克塔努",
 			"biography" : "鬼面兽一族拥有两个不同的人格：类人猿和文明人。布拉克塔努是类人猿，这事实从未变过。他在战斗中总是把自己的队友无情的丢在前方掩护，只是为了让他自己杀死更多的敌人。他不止一次因为不加区分杀死敌人和朋友而被捕入狱。",
-			"specialty" : 
-			{
+			"specialty" : {
 				"description" : "使用孤注一掷魔法时效果大增，但还要取决于英雄级别与目标级别之差(目标的级别越低，效果越好)。",
 				"tooltip" : "魔法增强：孤注一掷",
 				"name" : "孤注一掷"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "covenant/heroes/bractamus/spec-small.bmp",
 			"specialtyLarge" : "covenant/heroes/bractamus/spec-large.bmp",
 			"large" : "covenant/heroes/bractamus/portrait-large.bmp",
 			"small" : "covenant/heroes/bractamus/portrait-small.bmp"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"frenzy"
 		],
-		"army" :
-		[
-			{ "creature" : "cvGrunt", "min" : 15, "max" : 25 },
-			{ "creature" : "cvJackal", "min" : 6, "max" : 9 },
-			{ "creature" : "cvDrone", "min" : 4, "max" : 6}
+		"army" : [
+			{
+				"creature" : "cvGrunt",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "cvJackal",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "cvDrone",
+				"min" : 4,
+				"max" : 6
+			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -45,9 +50,8 @@
 				"skill" : "fireMagic"
 			}
 		],
-		
-		"specialty":
-		{
+
+		"specialty" : {
 			"bonuses" : {
 				"frostRing" : {
 					"subtype" : "spell.frenzy",

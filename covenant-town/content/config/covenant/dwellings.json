@@ -3,100 +3,173 @@
 		"types" : {
 			"cvSpirit" : {
 				"name" : "精神兵营",
-				"creatures" : [[ "cvGrunt" ]],
+				"creatures" : [
+					[
+						"cvGrunt"
+					]
+				],
 				"templates" : {
 					"default" : {
 						"animation" : "covenant/map/dwellings/dwelling-1.def",
-						"mask" : [ "VVV", "VVV", "VAB" ]
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VAB"
+						]
 					}
 				}
 			},
 			"cvPhantom" : {
 				"name" : "幻象之间",
-				"creatures" : [[ "cvJackal" ]],
+				"creatures" : [
+					[
+						"cvJackal"
+					]
+				],
 				"templates" : {
 					"default" : {
 						"animation" : "covenant/map/dwellings/dwelling-2.def",
-						"mask" : [ "VVV", "VBA", "VVV" ]
+						"mask" : [
+							"VVV",
+							"VBA",
+							"VVV"
+						]
 					}
 				}
 			},
 			"cvCorvette" : {
 				"name" : "虫群核心",
-				"creatures" : [[ "cvDrone" ]],
+				"creatures" : [
+					[
+						"cvDrone"
+					]
+				],
 				"templates" : {
-					"default" : {	
+					"default" : {
 						"animation" : "covenant/map/dwellings/dwelling-3.def",
-						"mask" : [ "VVV", "VVB", "VBA" ]
+						"mask" : [
+							"VVV",
+							"VVB",
+							"VBA"
+						]
 					}
 				}
 			},
 			"cvReplicator" : {
 				"name" : "鬼面吊舱",
-				"creatures" : [[ "cvHunter" ]],
+				"creatures" : [
+					[
+						"cvHunter"
+					]
+				],
 				"templates" : {
 					"default" : {
 						"animation" : "covenant/map/dwellings/dwelling-4.def",
-						"mask" : [ "VVVV", "VVVV", "VVVB", "VVVA" ]
+						"mask" : [
+							"VVVV",
+							"VVVV",
+							"VVVB",
+							"VVVA"
+						]
 					}
 				}
 			},
 			"cvEliteDrop" : {
 				"name" : "精英飞船",
-				"creatures" : [[ "cvElite" ]],
+				"creatures" : [
+					[
+						"cvElite"
+					]
+				],
 				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "covenant/map/dwellings/dwelling-5.def",
-						"mask" : [ "VVV", "VVB", "VVA" ]
+						"mask" : [
+							"VVV",
+							"VVB",
+							"VVA"
+						]
 					}
 				}
 			},
 			"cvPortal" : {
 				"name" : "传送接口",
-				"creatures" : [[ "cvMehamorf" ]],
+				"creatures" : [
+					[
+						"cvMehamorf"
+					]
+				],
 				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "covenant/map/dwellings/dwelling-6.def",
-						"mask" : [ "VVV", "VVB", "VVA" ]
+						"mask" : [
+							"VVV",
+							"VVB",
+							"VVA"
+						]
 					}
 				}
 			},
 			"cvSummit" : {
 				"name" : "尖峰议会",
-				"creatures" : [[ "cvHelion" ]],
+				"creatures" : [
+					[
+						"cvHelion"
+					]
+				],
 				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "covenant/map/dwellings/dwelling-7.def",
-						"mask" : [ "VVV", "VVB", "VAB" ]
+						"mask" : [
+							"VVV",
+							"VVB",
+							"VAB"
+						]
 					}
 				}
 			},
 			"cvAncientSummit" : {
 				"name" : "远古议会",
-				"creatures" : [[ "cvSiegesHelions" ]],
+				"creatures" : [
+					[
+						"cvSiegesHelions"
+					]
+				],
 				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "covenant/map/dwellings/dwelling-8.def",
-						"mask" : [ "VVV", "VVB", "VAB" ]
+						"mask" : [
+							"VVV",
+							"VVB",
+							"VAB"
+						]
 					}
 				}
 			},
 			"cvUfo" : {
 				"name" : "天外来客",
-				"creatures" : [[ "cvBriteres" ]],
+				"creatures" : [
+					[
+						"cvBriteres"
+					]
+				],
 				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "covenant/map/dwellings/dwelling-9.def",
-	
-						"mask" : [ "VVVV", "VVVV", "VBAB" ]
-				       }
+
+						"mask" : [
+							"VVVV",
+							"VVVV",
+							"VBAB"
+						]
+					}
 				}
 			}
-		}		
+		}
 	}
 }

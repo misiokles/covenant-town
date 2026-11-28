@@ -1,37 +1,42 @@
 {
-	"vadam" :
-	{
+	"vadam" : {
 		"class" : "slipspacer",
 		"female" : false,
 
-		"texts" :
-		{
+		"texts" : {
 			"name" : "提尔瓦达",
 			"biography" : "升任船长后不久，提尔因训练失误而受伤。由于桑赫里精英的文化中，在医生手下流血等同于丧失荣誉，因此他的家人匆匆赶到事件现场将他接走，并由医生到家中为他治疗。在康复期间，西尔手工制作了一套老式的多米尔兽毛皮船长斗篷，从此总是披着它来提醒自己永不消沉。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "在后勤学上每级得到5%的额外奖励。",
 				"tooltip" : "技能加成：后勤学",
 				"name" : "后勤学"
 			}
 		},
-		"images" :
-		{
-		
+		"images" : {
 			"specialtySmall" : "covenant/heroes/vadam/specsmall.bmp",
 			"specialtyLarge" : "covenant/heroes/vadam/speclarge.bmp",
 			"large" : "covenant/heroes/vadam/portrait-large.bmp",
 			"small" : "covenant/heroes/vadam/portrait-small.bmp"
 		},
-		"army" :
-		[
-			{ "creature" : "cvGrunt", "min" : 15, "max" : 25 },
-			{ "creature" : "cvJackal", "min" : 6, "max" : 9 },
-			{ "creature" : "cvDrone", "min" : 4, "max" : 6}
+		"army" : [
+			{
+				"creature" : "cvGrunt",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "cvJackal",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "cvDrone",
+				"min" : 4,
+				"max" : 6
+			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "offence"
@@ -41,9 +46,9 @@
 				"skill" : "logistics"
 			}
 		],
-		
-		"specialty": //logistics bonus
-		{
+
+		//logistics bonus
+		"specialty" : {
 			"bonuses" : {
 				"logistics" : {
 					"targetSourceType" : "SECONDARY_SKILL",

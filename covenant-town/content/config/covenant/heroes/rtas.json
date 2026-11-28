@@ -1,36 +1,42 @@
 {
-	"rtas" : 
-	{
+	"rtas" : {
 		"class" : "slipspacer",
 		"female" : false,
-                 "texts" :
-		{
+		"texts" : {
 			"name" : "塔斯维顿",
 			"biography" : "为了杀死洪魔，塔斯维顿使用工程师站设置了一个朝向太阳的跃迁飞船航线。在那段时间里，有人发现拉加特号已经遭到感染，塔斯不得不和他受感染的副司令库苏瓦伊作战。他命令队员对他的胳膊和脸部进行打击，割断他的左下颌骨，并给了完全感染的库苏瓦伊致命一击。",
-			"specialty" : 
-			{
+			"specialty" : {
 				"description" : "在理财术上每级得到5%的额外奖励。",
 				"tooltip" : "技能加成：理财术",
 				"name" : "理财术"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "covenant/heroes/rtas/spec-small.bmp",
 			"specialtyLarge" : "covenant/heroes/rtas/spec-large.bmp",
 			"large" : "covenant/heroes/rtas/portrait-large.bmp",
 			"small" : "covenant/heroes/rtas/portrait-small.bmp"
 		},
-		"army" :
-		[
-			{ "creature" : "cvGrunt", "min" : 15, "max" : 25 },
-			{ "creature" : "cvJackal", "min" : 6, "max" : 9 },
-			{ "creature" : "cvDrone", "min" : 4, "max" : 6}
+		"army" : [
+			{
+				"creature" : "cvGrunt",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "cvJackal",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "cvDrone",
+				"min" : 4,
+				"max" : 6
+			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "offence"
@@ -40,9 +46,9 @@
 				"skill" : "estates"
 			}
 		],
-		
-		"specialty": //defense bonus
-		{
+
+		//defense bonus
+		"specialty" : {
 			"bonuses" : {
 				"estates" : {
 					"subtype" : "resource.gold",

@@ -1,35 +1,41 @@
 {
-	"vergil" : 
-	{
+	"vergil" : {
 		"class" : "councillor",
 		"female" : true,
-                 "texts" :
-		{
+		"texts" : {
 			"name" : "维吉尔",
 			"biography" : "当“星盟-地球战争”和对新蒙巴萨的突袭爆发时，维吉尔试着解救受困于萨迪斯的父亲，守卫当地的地方民兵、警察和UNSC海军陆战队员调度了许多载具来协助她。后来维吉尔向UNSC投降，使自己被维罗尼卡·达雷及其ODST特战小组俘获，向UNSC提供了有关星盟的重要信息，以及他们对新蒙巴萨的意图。",
-			"specialty" : 
-			{
+			"specialty" : {
 				"description" : "在学习能力上每级得到5%的额外奖励。",
 				"tooltip" : "技能加成：学习能力",
 				"name" : "学习能力"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "covenant/heroes/vergil/spec-small.bmp",
 			"specialtyLarge" : "covenant/heroes/vergil/spec-large.bmp",
 			"large" : "covenant/heroes/vergil/portrait-large.bmp",
 			"small" : "covenant/heroes/vergil/portrait-small.bmp"
 		},
-		"army" :
-		[
-			{ "creature" : "cvGrunt", "min" : 15, "max" : 25 },
-			{ "creature" : "cvJackal", "min" : 6, "max" : 9 },
-			{ "creature" : "cvDrone", "min" : 4, "max" : 6}
+		"army" : [
+			{
+				"creature" : "cvGrunt",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "cvJackal",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "cvDrone",
+				"min" : 4,
+				"max" : 6
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -39,9 +45,9 @@
 				"skill" : "learning"
 			}
 		],
-		
-		"specialty": //learning bonus
-		{
+
+		//learning bonus
+		"specialty" : {
 			"bonuses" : {
 				"learning" : {
 					"type" : "HERO_EXPERIENCE_GAIN_PERCENT",

@@ -1,33 +1,26 @@
 {
-	"hopalong" : 
-	{
+	"hopalong" : {
 		"class" : "councillor",
 		"female" : false,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "哈布朗",
 			"biography" : "哈布朗不仅是全星盟最好的克尔维特飞行员，而且也是唯一一位受到各个种族尊敬的兵蜂战士。在同类型的传奇人物中，哈布朗击落了37架UNSC巡洋舰，没有一个敌人能从被他击落的战舰上逃脱。他更著名的事迹是驾驶战列巡洋舰进行光速飞行的技术比AI更高超。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "达到3级以后提高异虫或雄蜂的攻击力与防御力。",
 				"tooltip" : "生物强化：异虫",
 				"name" : "异虫"
 			}
-		
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "covenant/heroes/hopalong/spec-small.bmp",
 			"specialtyLarge" : "covenant/heroes/hopalong/spec-large.bmp",
 			"large" : "covenant/heroes/hopalong/portrait-large.bmp",
 			"small" : "covenant/heroes/hopalong/portrait-small.bmp"
 		},
-		"spellbook" :
-		[
+		"spellbook" : [
 			"haste"
 		],
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "cvGrunt",
 				"max" : 25,
@@ -45,8 +38,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -56,7 +48,7 @@
 				"skill" : "tactics"
 			}
 		],
-		
+
 		"specialty" : {
 			"creature" : "cvDrone"
 		}

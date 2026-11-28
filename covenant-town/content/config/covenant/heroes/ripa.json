@@ -1,31 +1,38 @@
 {
-	"ripa" :
-	{
+	"ripa" : {
 		"class" : "councillor",
 		"female" : false,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "瑞帕摩兰",
 			"biography" : "瑞帕摩兰在收获运动和其他外殖民地运动期间是桑赫里盟军的指挥官，直到他在2531年的死亡。在领导政变反对他的氏族并且在决心之地战败以后，作为惩罚，他被任命为胜利之路的第十七位仲裁者，主要是在悲怆先知的监督和敦促下活动。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "在鹰眼术上每级得到5%的额外奖励。",
 				"tooltip" : "技能加成：鹰眼术",
 				"name" : "鹰眼术"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "covenant/heroes/ripa/spec-small.bmp",
 			"specialtyLarge" : "covenant/heroes/ripa/spec-large.bmp",
 			"large" : "covenant/heroes/ripa/portrait-large.bmp",
 			"small" : "covenant/heroes/ripa/portrait-small.bmp"
 		},
-		"army" :
-		[
-			{ "creature" : "cvGrunt", "min" : 15, "max" : 25 },
-			{ "creature" : "cvJackal", "min" : 6, "max" : 9 },
-			{ "creature" : "cvDrone", "min" : 4, "max" : 6}
+		"army" : [
+			{
+				"creature" : "cvGrunt",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "cvJackal",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "cvDrone",
+				"min" : 4,
+				"max" : 6
+			}
 		],
 
 		"skills" : [
@@ -38,9 +45,9 @@
 				"skill" : "eagleEye"
 			}
 		],
-		
-		"specialty": //defense bonus
-		{
+
+		//defense bonus
+		"specialty" : {
 			"bonuses" : {
 				"eagleEye" : {
 					"type" : "LEARN_BATTLE_SPELL_CHANCE",

@@ -1,37 +1,43 @@
 {
-	"fal" :
-	{
+	"fal" : {
 		"class" : "slipspacer",
 		"female" : false,
 
-		"texts" :
-		{
+		"texts" : {
 			"name" : "法尔查文",
 			"biography" : "人们认为法尔查文是运气不好，所以赢得了这个精英指挥官的职位。在星盟-人类战争中，他相继成为许多不同战队的一员，但在所有这些战队中，他是唯一一个能够存活到战后的人。讽刺的是，法尔认为这代表他非常幸运。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "在幸运术上每级得到5%的额外奖励。",
 				"tooltip" : "技能加成：幸运术",
 				"name" : "幸运术"
 			}
 		},
-		
-		"images" :
-		{
+
+		"images" : {
 			"specialtySmall" : "covenant/heroes/fal/spec-small.bmp",
 			"specialtyLarge" : "covenant/heroes/fal/spec-large.bmp",
 			"large" : "covenant/heroes/fal/portrait-large.bmp",
 			"small" : "covenant/heroes/fal/portrait-small.bmp"
 		},
-		"army" :
-		[
-			{ "creature" : "cvGrunt", "min" : 15, "max" : 25 },
-			{ "creature" : "cvJackal", "min" : 6, "max" : 9 },
-			{ "creature" : "cvDrone", "min" : 4, "max" : 6}
+		"army" : [
+			{
+				"creature" : "cvGrunt",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "cvJackal",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "cvDrone",
+				"min" : 4,
+				"max" : 6
+			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "tactics"
@@ -41,9 +47,9 @@
 				"skill" : "luck"
 			}
 		],
-		
-		"specialty": //logistics bonus
-		{
+
+		//logistics bonus
+		"specialty" : {
 			"bonuses" : {
 				"luck" : {
 					"type" : "LUCK",

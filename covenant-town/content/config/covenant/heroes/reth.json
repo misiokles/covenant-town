@@ -1,28 +1,23 @@
 {
-	"reth" : 
-	{
+	"reth" : {
 		"class" : "slipspacer",
 		"female" : false,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "雷斯",
-			"biography" : "在“星盟异端起义”期间，当他用一把等离子手枪击落人类的鹈鹕运输机时，雷斯给仲裁者留下了深刻的印象。他被分配了自己的军队，其中包括精英战士和猎人，这导致了一场动荡，直到他艰难地赢得了猎人米杰柯罗的双重挑衅。从此他的领导地位不再受到质疑。", 
-			"specialty" :
-			{
+			"biography" : "在“星盟异端起义”期间，当他用一把等离子手枪击落人类的鹈鹕运输机时，雷斯给仲裁者留下了深刻的印象。他被分配了自己的军队，其中包括精英战士和猎人，这导致了一场动荡，直到他艰难地赢得了猎人米杰柯罗的双重挑衅。从此他的领导地位不再受到质疑。",
+			"specialty" : {
 				"description" : "达到2级以后提高豺狼步兵或豺狼队长的攻击力与防御力。",
 				"tooltip" : "生物强化：豺狼步兵",
 				"name" : "豺狼步兵"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "covenant/heroes/reth/spec-small.bmp",
 			"specialtyLarge" : "covenant/heroes/reth/spec-large.bmp",
 			"large" : "covenant/heroes/reth/portrait-large.bmp",
 			"small" : "covenant/heroes/reth/portrait-small.bmp"
 		},
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "cvJackal",
 				"max" : 8,
@@ -40,14 +35,13 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "advanced",
 				"skill" : "tactics"
 			}
 		],
-		
+
 		"specialty" : {
 			"creature" : "cvJackal"
 		}

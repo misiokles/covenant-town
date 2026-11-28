@@ -1,35 +1,41 @@
 {
-	"tarturys" : 
-	{
+	"tarturys" : {
 		"class" : "slipspacer",
 		"female" : false,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "塔尔图斯",
 			"biography" : "在异端起义期间，塔尔图斯率领鬼面兽的队伍，从精英手中夺取了星盟的控制权。他不仅掌握传说中的重力锤技术，而且他抵抗三大先知思想控制的能力使得鬼面兽一族在这场风暴中获得了完全胜利。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "在抵抗力上每级得到5%的额外奖励。",
 				"tooltip" : "技能加成：抵抗力",
 				"name" : "抵抗力"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "covenant/heroes/tarturys/spec-small.bmp",
 			"specialtyLarge" : "covenant/heroes/tarturys/spec-large.bmp",
 			"large" : "covenant/heroes/tarturys/portrait-large.bmp",
 			"small" : "covenant/heroes/tarturys/portrait-small.bmp"
 		},
 
-		"army" :
-		[
-			{ "creature" : "cvGrunt", "min" : 15, "max" : 25 },
-			{ "creature" : "cvJackal", "min" : 6, "max" : 9 },
-			{ "creature" : "cvDrone", "min" : 4, "max" : 6}
+		"army" : [
+			{
+				"creature" : "cvGrunt",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "cvJackal",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "cvDrone",
+				"min" : 4,
+				"max" : 6
+			}
 		],
-		"skills" : 
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "offence"
@@ -39,9 +45,9 @@
 				"skill" : "resistance"
 			}
 		],
-		
-		"specialty": //abyssSeahorse
-		{
+
+		//abyssSeahorse
+		"specialty" : {
 			"bonuses" : {
 				"resistance" : {
 					"type" : "MAGIC_RESISTANCE",
